@@ -1,10 +1,10 @@
 {
- "https://www.imf.org/en/Capacity-Development/training": {
-  "fails": 2,
-  "lastDay": "2026-12-03"
- },
  "http://kavitakosh.org/": {
+  "fails": 2,
+  "lastDay": "2026-12-04"
+ },
+ "https://www.merlot.org/": {
   "fails": 1,
-  "lastDay": "2026-12-03"
+  "lastDay": "2026-12-04"
  }
 }
