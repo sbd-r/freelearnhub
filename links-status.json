@@ -1,10 +1,22 @@
 {
- "http://kavitakosh.org/": {
-  "fails": 2,
-  "lastDay": "2026-12-04"
- },
- "https://www.merlot.org/": {
+ "https://www.virtualbox.org/": {
   "fails": 1,
-  "lastDay": "2026-12-04"
+  "lastDay": "2026-12-05"
+ },
+ "https://www.r-project.org/": {
+  "fails": 1,
+  "lastDay": "2026-12-05"
+ },
+ "https://www.daad.de/en/": {
+  "fails": 1,
+  "lastDay": "2026-12-05"
+ },
+ "https://www.educanada.ca/": {
+  "fails": 1,
+  "lastDay": "2026-12-05"
+ },
+ "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
+  "fails": 1,
+  "lastDay": "2026-12-05"
  }
 }
