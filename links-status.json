@@ -1,22 +1,18 @@
 {
- "https://www.virtualbox.org/": {
+ "https://www.merlot.org/": {
   "fails": 1,
-  "lastDay": "2026-12-05"
+  "lastDay": "2026-12-06"
  },
- "https://www.r-project.org/": {
+ "https://zenodo.org/": {
   "fails": 1,
-  "lastDay": "2026-12-05"
+  "lastDay": "2026-12-06"
  },
- "https://www.daad.de/en/": {
+ "https://openlibrary.org/works/OL19932156W": {
   "fails": 1,
-  "lastDay": "2026-12-05"
+  "lastDay": "2026-12-06"
  },
- "https://www.educanada.ca/": {
+ "https://openlibrary.org/works/OL1751683W": {
   "fails": 1,
-  "lastDay": "2026-12-05"
- },
- "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-  "fails": 1,
-  "lastDay": "2026-12-05"
+  "lastDay": "2026-12-06"
  }
 }
