@@ -1,18 +1,6 @@
 {
- "https://www.merlot.org/": {
+ "https://www.nu.ac.bd/": {
   "fails": 1,
-  "lastDay": "2026-12-06"
- },
- "https://zenodo.org/": {
-  "fails": 1,
-  "lastDay": "2026-12-06"
- },
- "https://openlibrary.org/works/OL19932156W": {
-  "fails": 1,
-  "lastDay": "2026-12-06"
- },
- "https://openlibrary.org/works/OL1751683W": {
-  "fails": 1,
-  "lastDay": "2026-12-06"
+  "lastDay": "2026-12-07"
  }
 }
