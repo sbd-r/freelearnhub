@@ -1,6 +1,30 @@
 {
- "https://www.nu.ac.bd/": {
+ "https://inkscape.org/learn/tutorials/": {
   "fails": 1,
-  "lastDay": "2026-12-07"
+  "lastDay": "2026-12-08"
+ },
+ "https://zenodo.org/": {
+  "fails": 1,
+  "lastDay": "2026-12-08"
+ },
+ "https://www.ib.bioninja.com.au/": {
+  "fails": 1,
+  "lastDay": "2026-12-08"
+ },
+ "https://openlibrary.org/works/OL15444205W": {
+  "fails": 1,
+  "lastDay": "2026-12-08"
+ },
+ "https://openlibrary.org/works/OL1643770W": {
+  "fails": 1,
+  "lastDay": "2026-12-08"
+ },
+ "https://openlibrary.org/works/OL1847023W": {
+  "fails": 1,
+  "lastDay": "2026-12-08"
+ },
+ "https://openlibrary.org/works/OL1073898W": {
+  "fails": 1,
+  "lastDay": "2026-12-08"
  }
 }
