@@ -1,30 +1,10 @@
 {
- "https://inkscape.org/learn/tutorials/": {
+ "https://open.umn.edu/opentextbooks/": {
   "fails": 1,
-  "lastDay": "2026-12-08"
+  "lastDay": "2026-12-09"
  },
- "https://zenodo.org/": {
+ "http://bdlaws.minlaw.gov.bd/": {
   "fails": 1,
-  "lastDay": "2026-12-08"
- },
- "https://www.ib.bioninja.com.au/": {
-  "fails": 1,
-  "lastDay": "2026-12-08"
- },
- "https://openlibrary.org/works/OL15444205W": {
-  "fails": 1,
-  "lastDay": "2026-12-08"
- },
- "https://openlibrary.org/works/OL1643770W": {
-  "fails": 1,
-  "lastDay": "2026-12-08"
- },
- "https://openlibrary.org/works/OL1847023W": {
-  "fails": 1,
-  "lastDay": "2026-12-08"
- },
- "https://openlibrary.org/works/OL1073898W": {
-  "fails": 1,
-  "lastDay": "2026-12-08"
+  "lastDay": "2026-12-09"
  }
 }
