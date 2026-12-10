@@ -1,10 +1,6 @@
 {
- "https://open.umn.edu/opentextbooks/": {
+ "https://www.scribus.net/": {
   "fails": 1,
-  "lastDay": "2026-12-09"
- },
- "http://bdlaws.minlaw.gov.bd/": {
-  "fails": 1,
-  "lastDay": "2026-12-09"
+  "lastDay": "2026-12-10"
  }
 }
