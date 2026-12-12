@@ -1,1 +1,50 @@
-{}
+{
+ "https://www.virtualbox.org/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://www.teachers.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://unccelearn.org/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://www.daad.de/en/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://www.studyinkorea.go.kr/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://clonezilla.org/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "http://ciml.info/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://openlearning.mit.edu/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://www.educanada.ca/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://www.bb.org.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ },
+ "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
+  "fails": 1,
+  "lastDay": "2026-12-12"
+ }
+}
