@@ -1,10 +1,6 @@
 {
- "https://unccelearn.org/": {
-  "fails": 2,
-  "lastDay": "2026-12-13"
- },
- "https://nextcloud.com/": {
+ "https://oli.cmu.edu/": {
   "fails": 1,
-  "lastDay": "2026-12-13"
+  "lastDay": "2026-12-14"
  }
 }
