@@ -1,6 +1,42 @@
 {
- "https://oli.cmu.edu/": {
+ "https://ictd.gov.bd/": {
   "fails": 1,
-  "lastDay": "2026-12-14"
+  "lastDay": "2026-12-15"
+ },
+ "https://bteb.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://www.teachers.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://moedu.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://dshe.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://bpsc.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://bangladesh.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://mof.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://mofa.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
+ },
+ "https://cabinet.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-15"
  }
 }
