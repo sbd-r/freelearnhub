@@ -1,54 +1,14 @@
 {
- "https://automatetheboringstuff.com/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://greenteapress.com/wp/think-python-2e/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://beej.us/guide/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://greenteapress.com/wp/think-stats-2e/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://greenteapress.com/wp/think-java-2e/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://greenteapress.com/wp/think-bayes/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
  "https://www.daad.de/en/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://www.studyinkorea.go.kr/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://www.geany.org/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://web.stanford.edu/class/cs224n/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "https://web.stanford.edu/~jurafsky/slp3/": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
- },
- "http://incompleteideas.net/book/the-book-2nd.html": {
-  "fails": 1,
-  "lastDay": "2026-12-18"
+  "fails": 2,
+  "lastDay": "2026-12-19"
  },
  "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
+  "fails": 2,
+  "lastDay": "2026-12-19"
+ },
+ "https://www.teachers.gov.bd/": {
   "fails": 1,
-  "lastDay": "2026-12-18"
+  "lastDay": "2026-12-19"
  }
 }
