@@ -1,14 +1,6 @@
 {
- "https://www.daad.de/en/": {
-  "fails": 2,
-  "lastDay": "2026-12-19"
- },
- "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-  "fails": 2,
-  "lastDay": "2026-12-19"
- },
- "https://www.teachers.gov.bd/": {
+ "https://www.studyinkorea.go.kr/": {
   "fails": 1,
-  "lastDay": "2026-12-19"
+  "lastDay": "2026-12-20"
  }
 }
