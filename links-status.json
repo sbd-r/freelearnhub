@@ -1,6 +1,18 @@
 {
- "https://www.studyinkorea.go.kr/": {
+ "https://oli.cmu.edu/": {
   "fails": 1,
-  "lastDay": "2026-12-20"
+  "lastDay": "2026-12-21"
+ },
+ "https://library.si.edu/": {
+  "fails": 1,
+  "lastDay": "2026-12-21"
+ },
+ "https://openlibrary.org/works/OL47181W": {
+  "fails": 1,
+  "lastDay": "2026-12-21"
+ },
+ "https://openlibrary.org/works/OL1751683W": {
+  "fails": 1,
+  "lastDay": "2026-12-21"
  }
 }
