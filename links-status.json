@@ -1,18 +1,10 @@
 {
- "https://oli.cmu.edu/": {
+ "https://www.geogebra.org/classroom": {
   "fails": 1,
-  "lastDay": "2026-12-21"
+  "lastDay": "2026-12-22"
  },
- "https://library.si.edu/": {
+ "https://nextcloud.com/": {
   "fails": 1,
-  "lastDay": "2026-12-21"
- },
- "https://openlibrary.org/works/OL47181W": {
-  "fails": 1,
-  "lastDay": "2026-12-21"
- },
- "https://openlibrary.org/works/OL1751683W": {
-  "fails": 1,
-  "lastDay": "2026-12-21"
+  "lastDay": "2026-12-22"
  }
 }
