@@ -1,1 +1,50 @@
-{}
+{
+ "https://dhakaeducationboard.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "http://www.educationboardresults.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://admission.eis.du.ac.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.du.ac.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.buet.ac.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.juniv.edu/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.cu.ac.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.ugc.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://dghs.gov.bd/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.educanada.ca/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://www.ewubd.edu/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ },
+ "https://eboardresults.com/": {
+  "fails": 1,
+  "lastDay": "2026-12-25"
+ }
+}
