@@ -1,18 +1,10 @@
 {
- "https://www.cu.ac.bd/": {
-  "fails": 2,
-  "lastDay": "2026-12-26"
- },
- "https://dghs.gov.bd/": {
-  "fails": 2,
-  "lastDay": "2026-12-26"
- },
- "http://bdlaws.minlaw.gov.bd/": {
+ "https://www.educanada.ca/": {
   "fails": 1,
-  "lastDay": "2026-12-26"
+  "lastDay": "2026-12-27"
  },
- "https://podcasts.ox.ac.uk/": {
+ "https://www.ewubd.edu/": {
   "fails": 1,
-  "lastDay": "2026-12-26"
+  "lastDay": "2026-12-27"
  }
 }
