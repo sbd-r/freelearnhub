@@ -1,34 +1,10 @@
 {
- "https://www.semrush.com/academy/": {
+ "https://www.codecademy.com/catalog": {
   "fails": 1,
-  "lastDay": "2026-12-28"
+  "lastDay": "2026-12-29"
  },
- "https://www.virtualbox.org/": {
+ "https://skillindiadigital.gov.in/": {
   "fails": 1,
-  "lastDay": "2026-12-28"
- },
- "https://zenodo.org/": {
-  "fails": 1,
-  "lastDay": "2026-12-28"
- },
- "https://craftinginterpreters.com/": {
-  "fails": 1,
-  "lastDay": "2026-12-28"
- },
- "https://en.banglapedia.org/": {
-  "fails": 1,
-  "lastDay": "2026-12-28"
- },
- "https://www.studyinkorea.go.kr/": {
-  "fails": 1,
-  "lastDay": "2026-12-28"
- },
- "https://clonezilla.org/": {
-  "fails": 1,
-  "lastDay": "2026-12-28"
- },
- "https://bn.banglapedia.org/": {
-  "fails": 1,
-  "lastDay": "2026-12-28"
+  "lastDay": "2026-12-29"
  }
 }
