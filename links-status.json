@@ -1,10 +1,1 @@
-{
- "http://bdlaws.minlaw.gov.bd/": {
-  "fails": 2,
-  "lastDay": "2026-12-31"
- },
- "https://www.scribus.net/": {
-  "fails": 1,
-  "lastDay": "2026-12-31"
- }
-}
+{}
