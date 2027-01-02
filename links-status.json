@@ -1,1 +1,18 @@
-{}
+{
+ "https://www.virtualbox.org/": {
+  "fails": 1,
+  "lastDay": "2027-01-02"
+ },
+ "https://nrich.maths.org/": {
+  "fails": 1,
+  "lastDay": "2027-01-02"
+ },
+ "https://craftinginterpreters.com/": {
+  "fails": 1,
+  "lastDay": "2027-01-02"
+ },
+ "https://www.studyinkorea.go.kr/": {
+  "fails": 1,
+  "lastDay": "2027-01-02"
+ }
+}
